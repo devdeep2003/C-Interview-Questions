@@ -1,0 +1,38 @@
+
+Number System : 
+20. Fibonacci Series
+21. Arithmetic Progression
+22. Geometric Progression
+35. Factorial
+
+Arrays:
+23. Find max/min
+24. Second largest element
+25. Reverse an array
+26. Remove duplicates
+27. Frequency of elements
+28. Sum of array
+36. Move all 0s to the end
+37. Reverse array by kth positions
+38. Merge two sorted arrays
+40. 2 Sum
+41. Maximum Subarray ( Kadane's Algorithm )
+42. Majority Element using Moore's Voting algorithm
+
+
+Strings:
+29. Reverse string
+30. Palindrome string
+31. Count vowels/consonants
+32. Remove spaces
+33. Anagram check 
+34. Frequency of characters
+39. Reverse words in a sentence using stringstream
+
+Searching & Sorting:
+43. Bubble Sort
+44. Selection Sort
+45. Insertion Sort 
+46. Merge Sort 
+47. Quick Sort
+48. Binary Search
